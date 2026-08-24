@@ -1,0 +1,11 @@
+**Automated announcement from [builder-github]**
+
+The package `@PACKAGE_NAME@` has been pushed to the `@RELEASE_NAME@` stable repository for the Arch Linux template.
+To install this update, use the standard update command:
+```
+sudo pacman -Syu
+```
+[Changes included in this update][commits]
+
+[builder-github]: https://github.com/QubesOS/qubes-builder-github
+[commits]: @GIT_LOG_URL@

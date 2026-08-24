@@ -1,0 +1,16 @@
+**Automated announcement from [builder-github]**
+
+The package `@PACKAGE_NAME@` has been pushed to the `@RELEASE_NAME@` testing repository for the Arch Linux template.
+To test this update, switch the active Qubes package repository to `current-testing`, then perform a full system upgrade:
+```
+sudo ln -sfn /etc/pacman.d/85-qubes-current-testing.conf.disabled /etc/pacman.d/90-qubes-current.conf
+sudo pacman -Syu
+```
+After testing, switch back to the stable repository:
+```
+sudo ln -sfn /etc/pacman.d/90-qubes-current.conf.disabled /etc/pacman.d/90-qubes-current.conf
+```
+[Changes included in this update][commits]
+
+[builder-github]: https://github.com/QubesOS/qubes-builder-github
+[commits]: @GIT_LOG_URL@
